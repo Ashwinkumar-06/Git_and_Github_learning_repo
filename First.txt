@@ -2,3 +2,7 @@
 
 
 // I want to go into commit 2
+
+// re-checking git diff command
+
+// checking alignment of files 
